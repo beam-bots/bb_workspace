@@ -29,6 +29,7 @@ erl_crash.dump
 /bb_camera_ffmpeg/
 /bb_camera_libcamera/
 /bb_camera_v4l/
+/bb_camera_webrtc/
 /bb_estimator_ahrs/
 /bb_example_so101/
 /bb_example_wx200/
