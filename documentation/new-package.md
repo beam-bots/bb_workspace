@@ -252,6 +252,15 @@ every package at once.
 repository holds the reusable workflow, the renovate preset and the ruleset
 sync, so a new repository needs to exist in that organisation to inherit them.
 
+GitHub Pages is not enabled on a new repository, and the shared workflow
+deploys docs to it on every push to the default branch. Enable it, deploying
+from Actions, before the first push, or that push's CI fails at
+*Deploy docs to GitHub Pages* even though every check passed:
+
+```sh
+gh api -X POST repos/beam-bots/bb_sensor_thing/pages -f build_type=workflow
+```
+
 ## Adding it to the workspace
 
 `bin/bb-sync` discovers `beam-bots/*` through the GitHub API, so a package is

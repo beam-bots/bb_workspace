@@ -32,10 +32,15 @@ erl_crash.dump
 /bb_camera_webrtc/
 /bb_estimator_ahrs/
 /bb_estimator_aruco/
+/bb_estimator_object_detection/
+/bb_estimator_yolo/
 /bb_example_wx200/
 /bb_examples/
 /bb_ik_dls/
 /bb_ik_fabrik/
+/bb_inference/
+/bb_inference_opencv/
+/bb_inference_tflite/
 /bb_jido/
 /bb_kino/
 /bb_liveview/
