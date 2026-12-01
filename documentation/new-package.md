@@ -198,10 +198,9 @@ Record *why* a decision was made, especially where it looks wrong from
 outside. A decision with its reasoning attached does not get reverted by the
 next person through.
 
-When a decision changes what a user of the package sees or has to do, the
-reasoning belongs in `documentation/topics/` as well. `AGENTS.md` keeps the
-next contributor from undoing it; the explanation page tells the user why it
-behaves that way.
+Explain a user-visible design decision in `documentation/topics/` as well
+when the reasoning helps users understand the package's behaviour or
+limits. Keep notes that only matter to contributors in `AGENTS.md`.
 
 ### `documentation/`
 
