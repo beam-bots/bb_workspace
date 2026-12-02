@@ -152,8 +152,9 @@ The recurring pair for "run an algorithm against a robot":
 
 - **`BB.Controller`** — long-lived, supervised, robot-level. Usually runs a
   periodic loop (see `bb_pid_controller` and `bb_servo_feetech`'s controller).
-  Optional `disarm/1` registers it with `BB.Safety`. **Gotcha:** controllers
-  default to
+  Its `disarm/1` callback is optional, and only runs if the controller calls
+  `BB.Safety.register/2` itself — registration is never automatic.
+  **Gotcha:** controllers default to
   `simulation: :omit` (`bb/lib/bb/dsl.ex`), so a DSL-declared controller does
   *not* start under simulation unless set to `:mock`/`:start`.
 - **`BB.Command`** — short-lived GenServer; `handle_command/3` + `result/1`;
