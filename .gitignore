@@ -33,6 +33,7 @@ erl_crash.dump
 /bb_estimator_ahrs/
 /bb_estimator_aruco/
 /bb_estimator_object_detection/
+/bb_estimator_semantic_segmentation/
 /bb_estimator_yolo/
 /bb_example_wx200/
 /bb_examples/
